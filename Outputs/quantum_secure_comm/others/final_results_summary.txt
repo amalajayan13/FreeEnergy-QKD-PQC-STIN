@@ -193,12 +193,12 @@ Quantum-Secure 6G STIN - Results Summary
 - reference: nodes=10, edges=18.0, flows=5
 - medium: nodes=22, edges=54.0, flows=12
 - large: nodes=44, edges=110.0, flows=24
-    * proposed, large, compound_stress: weighted_secure_ratio=0.5150, decision_time_per_slot=41.7 ms
-    * proposed, large, nominal: weighted_secure_ratio=0.8581, decision_time_per_slot=50.8 ms
-    * proposed, medium, compound_stress: weighted_secure_ratio=0.5234, decision_time_per_slot=18.4 ms
-    * proposed, medium, nominal: weighted_secure_ratio=0.8679, decision_time_per_slot=17.5 ms
-    * proposed, reference, compound_stress: weighted_secure_ratio=0.6538, decision_time_per_slot=5.6 ms
-    * proposed, reference, nominal: weighted_secure_ratio=0.9718, decision_time_per_slot=5.8 ms
+    * proposed, large, compound_stress: weighted_secure_ratio=0.5150, decision_time_per_slot=21.5 ms
+    * proposed, large, nominal: weighted_secure_ratio=0.8581, decision_time_per_slot=26.3 ms
+    * proposed, medium, compound_stress: weighted_secure_ratio=0.5234, decision_time_per_slot=7.0 ms
+    * proposed, medium, nominal: weighted_secure_ratio=0.8679, decision_time_per_slot=7.2 ms
+    * proposed, reference, compound_stress: weighted_secure_ratio=0.6538, decision_time_per_slot=2.4 ms
+    * proposed, reference, nominal: weighted_secure_ratio=0.9718, decision_time_per_slot=2.1 ms
 
 11. Key findings
 - Nominal: proposed is significantly better than 4/5 baselines in weighted secure ratio (p<0.05): milp_max_secure, max_security, latency_first, pqc_trust.
@@ -345,4 +345,4 @@ Figures:
 - fig9_free_energy_over_time.pdf
 - fig9_free_energy_over_time.png
 
-Total notebook runtime: 37.6 min
+Total notebook runtime: 14.0 min

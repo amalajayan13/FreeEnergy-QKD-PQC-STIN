@@ -1,0 +1,181 @@
+group,reference,baseline,metric,direction,n,mean_difference,ci_low,ci_high,wins,ties,losses,wilcoxon_p
+Default|compound_stress,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.38165606464550295,-0.4702039766450068,-0.2931081526459991,20,0,0,1.9073486328125e-06
+Default|compound_stress,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.07578242835595775,0.057356818426656686,0.09420803828525881,19,1,0,9.569173157059432e-05
+Default|compound_stress,proposed,max_security,energy_per_secure_unit,min,20,-0.5378138359886693,-0.6440530269322593,-0.4315746450450793,20,0,0,1.9073486328125e-06
+Default|compound_stress,proposed,max_security,weighted_secure_ratio,max,20,0.11019513574660633,0.08754592363057784,0.13284434786263483,19,1,0,9.555744839077428e-05
+Default|compound_stress,proposed,latency_first,energy_per_secure_unit,min,20,-0.4262279202457555,-0.5193503156416187,-0.3331055248498923,20,0,0,1.9073486328125e-06
+Default|compound_stress,proposed,latency_first,weighted_secure_ratio,max,20,0.10069758672699847,0.08042542324305338,0.12096975021094356,20,0,0,1.9073486328125e-06
+Default|compound_stress,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.40855020676693776,-0.47985158550389584,-0.3372488280299797,20,0,0,1.9073486328125e-06
+Default|compound_stress,proposed,pqc_trust,weighted_secure_ratio,max,20,0.10197492458521869,0.08426303242072417,0.11968681674971321,20,0,0,1.9073486328125e-06
+Default|compound_stress,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.5042793189180808,-0.613104608838765,-0.39545402899739646,20,0,0,1.9073486328125e-06
+Default|compound_stress,proposed,qkd_priority,weighted_secure_ratio,max,20,0.11170814479638007,0.08873501161193731,0.13468127798082283,19,1,0,9.569173157059432e-05
+Default|nominal,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.17898552027131434,-0.22416085932436622,-0.13381018121826246,19,0,1,3.814697265625e-06
+Default|nominal,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.02611236802413273,0.005718594473467533,0.04650614157479793,10,4,6,0.0854321165199584
+Default|nominal,proposed,max_security,energy_per_secure_unit,min,20,-0.18515550833122588,-0.2327539856453827,-0.13755703101706906,19,0,1,3.814697265625e-06
+Default|nominal,proposed,max_security,weighted_secure_ratio,max,20,0.028685897435897407,0.007976413276576819,0.049395381595217995,15,1,4,0.0063738931420964425
+Default|nominal,proposed,latency_first,energy_per_secure_unit,min,20,-0.031109268140706837,-0.06229652718059521,7.799089918153479e-05,12,0,8,0.08969497680664062
+Default|nominal,proposed,latency_first,weighted_secure_ratio,max,20,0.015389328808446462,-0.0006007002993041518,0.03137935791619707,12,3,5,0.043711924185896714
+Default|nominal,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.10925911688401709,-0.14722750473965612,-0.07129072902837806,19,0,1,3.814697265625e-06
+Default|nominal,proposed,pqc_trust,weighted_secure_ratio,max,20,0.022723416289592763,0.007522868145314826,0.0379239644338707,15,1,4,0.0031824959646004325
+Default|nominal,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.047652274263567065,-0.08953763525781683,-0.00576691326931731,15,0,5,0.01923370361328125
+Default|nominal,proposed,qkd_priority,weighted_secure_ratio,max,20,0.011858974358974362,-0.007958189510168162,0.031676138228116886,12,2,6,0.21086534994043127
+PQC processing energy x0.25|compound_stress,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.3788557304961085,-0.46689475051453877,-0.2908167104776782,20,0,0,1.9073486328125e-06
+PQC processing energy x0.25|compound_stress,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.07578242835595775,0.057356818426656686,0.09420803828525881,19,1,0,9.569173157059432e-05
+PQC processing energy x0.25|compound_stress,proposed,max_security,energy_per_secure_unit,min,20,-0.5339312866369147,-0.6395627003305064,-0.428299872943323,20,0,0,1.9073486328125e-06
+PQC processing energy x0.25|compound_stress,proposed,max_security,weighted_secure_ratio,max,20,0.11019513574660633,0.08754592363057784,0.13284434786263483,19,1,0,9.555744839077428e-05
+PQC processing energy x0.25|compound_stress,proposed,latency_first,energy_per_secure_unit,min,20,-0.42299986689901753,-0.5155929769135588,-0.33040675688447635,20,0,0,1.9073486328125e-06
+PQC processing energy x0.25|compound_stress,proposed,latency_first,weighted_secure_ratio,max,20,0.10069758672699847,0.08042542324305338,0.12096975021094356,20,0,0,1.9073486328125e-06
+PQC processing energy x0.25|compound_stress,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.40495979552086175,-0.47586124715923017,-0.33405834388249334,20,0,0,1.9073486328125e-06
+PQC processing energy x0.25|compound_stress,proposed,pqc_trust,weighted_secure_ratio,max,20,0.10197492458521869,0.08426303242072417,0.11968681674971321,20,0,0,1.9073486328125e-06
+PQC processing energy x0.25|compound_stress,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.5008696524218065,-0.609064267932971,-0.39267503691064193,20,0,0,1.9073486328125e-06
+PQC processing energy x0.25|compound_stress,proposed,qkd_priority,weighted_secure_ratio,max,20,0.11170814479638007,0.08873501161193731,0.13468127798082283,19,1,0,9.569173157059432e-05
+PQC processing energy x0.25|nominal,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.17848263834024652,-0.22349473838769185,-0.1334705382928012,19,0,1,3.814697265625e-06
+PQC processing energy x0.25|nominal,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.02611236802413273,0.005718594473467533,0.04650614157479793,10,4,6,0.0854321165199584
+PQC processing energy x0.25|nominal,proposed,max_security,energy_per_secure_unit,min,20,-0.1846424834766049,-0.23203909003427245,-0.13724587691893733,19,0,1,3.814697265625e-06
+PQC processing energy x0.25|nominal,proposed,max_security,weighted_secure_ratio,max,20,0.028685897435897407,0.007976413276576819,0.049395381595217995,15,1,4,0.0063738931420964425
+PQC processing energy x0.25|nominal,proposed,latency_first,energy_per_secure_unit,min,20,-0.03126663448933442,-0.06221350355665005,-0.000319765422018798,13,0,7,0.069580078125
+PQC processing energy x0.25|nominal,proposed,latency_first,weighted_secure_ratio,max,20,0.015389328808446462,-0.0006007002993041518,0.03137935791619707,12,3,5,0.043711924185896714
+PQC processing energy x0.25|nominal,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.10911265466935935,-0.14675441569521247,-0.07147089364350623,19,0,1,3.814697265625e-06
+PQC processing energy x0.25|nominal,proposed,pqc_trust,weighted_secure_ratio,max,20,0.022723416289592763,0.007522868145314826,0.0379239644338707,15,1,4,0.0031824959646004325
+PQC processing energy x0.25|nominal,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.04828923535581546,-0.08992638517843204,-0.006652085533198869,15,0,5,0.01531219482421875
+PQC processing energy x0.25|nominal,proposed,qkd_priority,weighted_secure_ratio,max,20,0.011858974358974362,-0.007958189510168162,0.031676138228116886,12,2,6,0.21086534994043127
+PQC processing energy x0.5|compound_stress,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.37980561309105154,-0.46802609472454004,-0.29158513145756304,20,0,0,1.9073486328125e-06
+PQC processing energy x0.5|compound_stress,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.07578242835595775,0.057356818426656686,0.09420803828525881,19,1,0,9.569173157059432e-05
+PQC processing energy x0.5|compound_stress,proposed,max_security,energy_per_secure_unit,min,20,-0.5352419076326445,-0.641091506643337,-0.4293923086219518,20,0,0,1.9073486328125e-06
+PQC processing energy x0.5|compound_stress,proposed,max_security,weighted_secure_ratio,max,20,0.11019513574660633,0.08754592363057784,0.13284434786263483,19,1,0,9.555744839077428e-05
+PQC processing energy x0.5|compound_stress,proposed,latency_first,energy_per_secure_unit,min,20,-0.4240923225597418,-0.5168695842133735,-0.33131506090611007,20,0,0,1.9073486328125e-06
+PQC processing energy x0.5|compound_stress,proposed,latency_first,weighted_secure_ratio,max,20,0.10069758672699847,0.08042542324305338,0.12096975021094356,20,0,0,1.9073486328125e-06
+PQC processing energy x0.5|compound_stress,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.4061730371480318,-0.4772218168478539,-0.33512425744820973,20,0,0,1.9073486328125e-06
+PQC processing energy x0.5|compound_stress,proposed,pqc_trust,weighted_secure_ratio,max,20,0.10197492458521869,0.08426303242072417,0.11968681674971321,20,0,0,1.9073486328125e-06
+PQC processing energy x0.5|compound_stress,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.5020226457990428,-0.6104408429125009,-0.39360444868558464,20,0,0,1.9073486328125e-06
+PQC processing energy x0.5|compound_stress,proposed,qkd_priority,weighted_secure_ratio,max,20,0.11170814479638007,0.08873501161193731,0.13468127798082283,19,1,0,9.569173157059432e-05
+PQC processing energy x0.5|nominal,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.17877422548808827,-0.22389335278453945,-0.1336550981916371,19,0,1,3.814697265625e-06
+PQC processing energy x0.5|nominal,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.02611236802413273,0.005718594473467533,0.04650614157479793,10,4,6,0.0854321165199584
+PQC processing energy x0.5|nominal,proposed,max_security,energy_per_secure_unit,min,20,-0.18493745159896438,-0.23244950894315367,-0.1374253942547751,19,0,1,3.814697265625e-06
+PQC processing energy x0.5|nominal,proposed,max_security,weighted_secure_ratio,max,20,0.028685897435897407,0.007976413276576819,0.049395381595217995,15,1,4,0.0063738931420964425
+PQC processing energy x0.5|nominal,proposed,latency_first,energy_per_secure_unit,min,20,-0.031338138877277766,-0.0623916125093963,-0.00028466524515922617,13,0,7,0.0758514404296875
+PQC processing energy x0.5|nominal,proposed,latency_first,weighted_secure_ratio,max,20,0.015389328808446462,-0.0006007002993041518,0.03137935791619707,12,3,5,0.043711924185896714
+PQC processing energy x0.5|nominal,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.10928543524506451,-0.14702532098559906,-0.07154554950452996,19,0,1,3.814697265625e-06
+PQC processing energy x0.5|nominal,proposed,pqc_trust,weighted_secure_ratio,max,20,0.022723416289592763,0.007522868145314826,0.0379239644338707,15,1,4,0.0031824959646004325
+PQC processing energy x0.5|nominal,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.04820087482921855,-0.08997027333083135,-0.0064314763276057535,15,0,5,0.01531219482421875
+PQC processing energy x0.5|nominal,proposed,qkd_priority,weighted_secure_ratio,max,20,0.011858974358974362,-0.007958189510168162,0.031676138228116886,12,2,6,0.21086534994043127
+PQC processing energy x2|compound_stress,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.3831599287277239,-0.47262966139454343,-0.2936901960609044,20,0,0,1.9073486328125e-06
+PQC processing energy x2|compound_stress,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.0755467571644042,0.05707737241767311,0.0940161419111353,19,1,0,9.569173157059432e-05
+PQC processing energy x2|compound_stress,proposed,max_security,energy_per_secure_unit,min,20,-0.5407606536740367,-0.6479705460025542,-0.4335507613455192,20,0,0,1.9073486328125e-06
+PQC processing energy x2|compound_stress,proposed,max_security,weighted_secure_ratio,max,20,0.10995946455505276,0.08725114364243308,0.13266778546767244,19,1,0,9.555744839077428e-05
+PQC processing energy x2|compound_stress,proposed,latency_first,energy_per_secure_unit,min,20,-0.42830207659110087,-0.52229899816651,-0.3343051550156917,20,0,0,1.9073486328125e-06
+PQC processing energy x2|compound_stress,proposed,latency_first,weighted_secure_ratio,max,20,0.1004619155354449,0.08014836770710963,0.12077546336378016,20,0,0,1.9073486328125e-06
+PQC processing energy x2|compound_stress,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.4111075069780673,-0.48286034270648936,-0.33935467124964525,20,0,0,1.9073486328125e-06
+PQC processing energy x2|compound_stress,proposed,pqc_trust,weighted_secure_ratio,max,20,0.10173925339366514,0.08396341817695693,0.11951508861037335,20,0,0,1.9073486328125e-06
+PQC processing energy x2|compound_stress,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.5065956261294746,-0.6166085594317664,-0.39658269282718284,20,0,0,1.9073486328125e-06
+PQC processing energy x2|compound_stress,proposed,qkd_priority,weighted_secure_ratio,max,20,0.11147247360482655,0.08843749358748473,0.13450745362216837,19,1,0,9.569173157059432e-05
+PQC processing energy x2|nominal,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.17977783483219997,-0.22522028481170356,-0.1343353848526964,19,0,1,3.814697265625e-06
+PQC processing energy x2|nominal,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.02611236802413273,0.005718594473467533,0.04650614157479793,10,4,6,0.0854321165199584
+PQC processing energy x2|nominal,proposed,max_security,energy_per_secure_unit,min,20,-0.18596134679018245,-0.23389763322678628,-0.13802506035357862,19,0,1,3.814697265625e-06
+PQC processing energy x2|nominal,proposed,max_security,weighted_secure_ratio,max,20,0.028685897435897407,0.007976413276576819,0.049395381595217995,15,1,4,0.0063738931420964425
+PQC processing energy x2|nominal,proposed,latency_first,energy_per_secure_unit,min,20,-0.03102125166199867,-0.06250781279949019,0.00046530947549285745,12,0,8,0.09730720520019531
+PQC processing energy x2|nominal,proposed,latency_first,weighted_secure_ratio,max,20,0.015389328808446462,-0.0006007002993041518,0.03137935791619707,12,3,5,0.043711924185896714
+PQC processing energy x2|nominal,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.10957620515635576,-0.1477436010766228,-0.07140880923608872,19,0,1,3.814697265625e-06
+PQC processing energy x2|nominal,proposed,pqc_trust,weighted_secure_ratio,max,20,0.022723416289592763,0.007522868145314826,0.0379239644338707,15,1,4,0.0031824959646004325
+PQC processing energy x2|nominal,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.04692479812669777,-0.08936509284435319,-0.0044845034090423425,15,0,5,0.03276824951171875
+PQC processing energy x2|nominal,proposed,qkd_priority,weighted_secure_ratio,max,20,0.011858974358974362,-0.007958189510168162,0.031676138228116886,12,2,6,0.21086534994043127
+PQC processing energy x4|compound_stress,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.39028612335825563,-0.4810059700177165,-0.29956627669879476,20,0,0,1.9073486328125e-06
+PQC processing energy x4|compound_stress,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.0755467571644042,0.05707737241767311,0.0940161419111353,19,1,0,9.569173157059432e-05
+PQC processing energy x4|compound_stress,proposed,max_security,energy_per_secure_unit,min,20,-0.5507727555108621,-0.6592557600639475,-0.4422897509577768,20,0,0,1.9073486328125e-06
+PQC processing energy x4|compound_stress,proposed,max_security,weighted_secure_ratio,max,20,0.10995946455505276,0.08725114364243308,0.13266778546767244,19,1,0,9.555744839077428e-05
+PQC processing energy x4|compound_stress,proposed,latency_first,energy_per_secure_unit,min,20,-0.43656885574788173,-0.5318892196656937,-0.3412484918300698,20,0,0,1.9073486328125e-06
+PQC processing energy x4|compound_stress,proposed,latency_first,weighted_secure_ratio,max,20,0.1004619155354449,0.08014836770710963,0.12077546336378016,20,0,0,1.9073486328125e-06
+PQC processing energy x4|compound_stress,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.42034057386641666,-0.4928832989018595,-0.3477978488309738,20,0,0,1.9073486328125e-06
+PQC processing energy x4|compound_stress,proposed,pqc_trust,weighted_secure_ratio,max,20,0.10173925339366514,0.08396341817695693,0.11951508861037335,20,0,0,1.9073486328125e-06
+PQC processing energy x4|compound_stress,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.5153467070183524,-0.6268028701651805,-0.40389054387152423,20,0,0,1.9073486328125e-06
+PQC processing energy x4|compound_stress,proposed,qkd_priority,weighted_secure_ratio,max,20,0.11147247360482655,0.08843749358748473,0.13450745362216837,19,1,0,9.569173157059432e-05
+PQC processing energy x4|nominal,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.1806578630630148,-0.22673391714211855,-0.13458180898391103,19,0,1,3.814697265625e-06
+PQC processing energy x4|nominal,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.02611236802413273,0.005718594473467533,0.04650614157479793,10,4,6,0.0854321165199584
+PQC processing energy x4|nominal,proposed,max_security,energy_per_secure_unit,min,20,-0.18686842281713897,-0.23553399195236063,-0.13820285368191731,19,0,1,3.814697265625e-06
+PQC processing energy x4|nominal,proposed,max_security,weighted_secure_ratio,max,20,0.028685897435897407,0.007976413276576819,0.049395381595217995,15,1,4,0.0063738931420964425
+PQC processing energy x4|nominal,proposed,latency_first,energy_per_secure_unit,min,20,-0.030140617813625824,-0.06274043522018076,0.0024591995929291142,13,0,7,0.09730720520019531
+PQC processing energy x4|nominal,proposed,latency_first,weighted_secure_ratio,max,20,0.015389328808446462,-0.0006007002993041518,0.03137935791619707,12,3,5,0.043711924185896714
+PQC processing energy x4|nominal,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.10950578081007674,-0.14781729366695331,-0.07119426795320016,19,0,1,3.814697265625e-06
+PQC processing energy x4|nominal,proposed,pqc_trust,weighted_secure_ratio,max,20,0.022723416289592763,0.007522868145314826,0.0379239644338707,15,1,4,0.0031824959646004325
+PQC processing energy x4|nominal,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.0447652449620027,-0.08855510163978747,-0.0009753882842179415,15,0,5,0.04405403137207031
+PQC processing energy x4|nominal,proposed,qkd_priority,weighted_secure_ratio,max,20,0.011858974358974362,-0.007958189510168162,0.031676138228116886,12,2,6,0.21086534994043127
+Satellite QKD power x0.25|compound_stress,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.285097809054322,-0.35059238375510116,-0.21960323435354293,20,0,0,1.9073486328125e-06
+Satellite QKD power x0.25|compound_stress,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.07283653846153845,0.05500969440060653,0.09066338252247037,19,1,0,9.569173157059432e-05
+Satellite QKD power x0.25|compound_stress,proposed,max_security,energy_per_secure_unit,min,20,-0.4159315701747497,-0.496027258677008,-0.3358358816724914,20,0,0,1.9073486328125e-06
+Satellite QKD power x0.25|compound_stress,proposed,max_security,weighted_secure_ratio,max,20,0.10724924585218701,0.08535661906934634,0.12914187263502766,19,1,0,9.569173157059432e-05
+Satellite QKD power x0.25|compound_stress,proposed,latency_first,energy_per_secure_unit,min,20,-0.3327207839935983,-0.4049447612497701,-0.2604968067374265,20,0,0,1.9073486328125e-06
+Satellite QKD power x0.25|compound_stress,proposed,latency_first,weighted_secure_ratio,max,20,0.09775169683257916,0.07845544419915652,0.11704794946600179,20,0,0,8.844915021211901e-05
+Satellite QKD power x0.25|compound_stress,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.32562465054775613,-0.3802876294063434,-0.27096167168916885,20,0,0,1.9073486328125e-06
+Satellite QKD power x0.25|compound_stress,proposed,pqc_trust,weighted_secure_ratio,max,20,0.09902903469079938,0.08207616854586434,0.11598190083573441,20,0,0,1.9073486328125e-06
+Satellite QKD power x0.25|compound_stress,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.3841410584817793,-0.46620820711121147,-0.30207390985234717,20,0,0,1.9073486328125e-06
+Satellite QKD power x0.25|compound_stress,proposed,qkd_priority,weighted_secure_ratio,max,20,0.10876225490196079,0.08650455051075681,0.13101995929316476,19,1,0,9.569173157059432e-05
+Satellite QKD power x0.25|nominal,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.11561393294129077,-0.14531028884221822,-0.0859175770403633,19,0,1,3.814697265625e-06
+Satellite QKD power x0.25|nominal,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.021662895927601827,0.0029368988998981563,0.0403888929553055,10,4,6,0.08871810759846396
+Satellite QKD power x0.25|nominal,proposed,max_security,energy_per_secure_unit,min,20,-0.11938803164840399,-0.15094730700463452,-0.08782875629217346,19,0,1,3.814697265625e-06
+Satellite QKD power x0.25|nominal,proposed,max_security,weighted_secure_ratio,max,20,0.024236425339366503,0.005804422502081682,0.04266842817665133,14,1,5,0.015142535427926028
+Satellite QKD power x0.25|nominal,proposed,latency_first,energy_per_secure_unit,min,20,-0.004182056818569929,-0.028418789835621065,0.020054676198481204,11,0,9,0.8408222198486328
+Satellite QKD power x0.25|nominal,proposed,latency_first,weighted_secure_ratio,max,20,0.010939856711915557,-0.0033059153284248216,0.025185628752255936,12,3,5,0.08578726824299819
+Satellite QKD power x0.25|nominal,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.06443423252237218,-0.09108787433782677,-0.0377805907069176,19,0,1,6.29425048828125e-05
+Satellite QKD power x0.25|nominal,proposed,pqc_trust,weighted_secure_ratio,max,20,0.01827394419306186,0.006038228340308316,0.0305096600458154,16,1,3,0.002200013062890384
+Satellite QKD power x0.25|nominal,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.012732174973750976,-0.042142446315533724,0.016678096368031775,12,0,8,0.34881019592285156
+Satellite QKD power x0.25|nominal,proposed,qkd_priority,weighted_secure_ratio,max,20,0.007409502262443457,-0.01074143901269798,0.025560443537584895,12,2,6,0.3801064937160792
+Satellite QKD power x0.5|compound_stress,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.3188786187864715,-0.3917096066115358,-0.2460476309614072,20,0,0,1.9073486328125e-06
+Satellite QKD power x0.5|compound_stress,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.07487273755656107,0.05656947061938727,0.09317600449373487,19,1,0,9.569173157059432e-05
+Satellite QKD power x0.5|compound_stress,proposed,max_security,energy_per_secure_unit,min,20,-0.45815371664781185,-0.5472168467566298,-0.3690905865389939,20,0,0,1.9073486328125e-06
+Satellite QKD power x0.5|compound_stress,proposed,max_security,weighted_secure_ratio,max,20,0.10928544494720964,0.0866551991530245,0.13191569074139478,19,1,0,9.569173157059432e-05
+Satellite QKD power x0.5|compound_stress,proposed,latency_first,energy_per_secure_unit,min,20,-0.3654845539460731,-0.44474126346723275,-0.28622784442491345,20,0,0,1.9073486328125e-06
+Satellite QKD power x0.5|compound_stress,proposed,latency_first,weighted_secure_ratio,max,20,0.09978789592760177,0.07947358973201081,0.12010220212319274,20,0,0,1.9073486328125e-06
+Satellite QKD power x0.5|compound_stress,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.35486122715590585,-0.4154260611026638,-0.2942963932091479,20,0,0,1.9073486328125e-06
+Satellite QKD power x0.5|compound_stress,proposed,pqc_trust,weighted_secure_ratio,max,20,0.101065233785822,0.08326934208742322,0.11886112548422077,20,0,0,1.9073486328125e-06
+Satellite QKD power x0.5|compound_stress,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.4257818698289689,-0.5165975799267195,-0.33496615973121824,20,0,0,1.9073486328125e-06
+Satellite QKD power x0.5|compound_stress,proposed,qkd_priority,weighted_secure_ratio,max,20,0.1107984539969834,0.08788913320822588,0.13370777478574095,19,1,0,9.569173157059432e-05
+Satellite QKD power x0.5|nominal,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.1368339313407337,-0.1719298945258893,-0.1017379681555781,19,0,1,3.814697265625e-06
+Satellite QKD power x0.5|nominal,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.02282711161387633,0.0041230343790351065,0.04153118884871755,10,4,6,0.08871810759846396
+Satellite QKD power x0.5|nominal,proposed,max_security,energy_per_secure_unit,min,20,-0.14140665983211304,-0.17827112882455073,-0.10454219083967534,19,0,1,3.814697265625e-06
+Satellite QKD power x0.5|nominal,proposed,max_security,weighted_secure_ratio,max,20,0.025400641025641,0.006621603553260549,0.04417967849802146,15,1,4,0.012283012127573302
+Satellite QKD power x0.5|nominal,proposed,latency_first,energy_per_secure_unit,min,20,-0.013253929882050642,-0.03931303643216846,0.012805176668067176,13,0,7,0.34881019592285156
+Satellite QKD power x0.5|nominal,proposed,latency_first,weighted_secure_ratio,max,20,0.012104072398190058,-0.002369038240067461,0.02657718303644758,12,3,5,0.06723527588690234
+Satellite QKD power x0.5|nominal,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.07947199659902221,-0.10959701478546403,-0.049346978412580386,19,0,1,1.9073486328125e-05
+Satellite QKD power x0.5|nominal,proposed,pqc_trust,weighted_secure_ratio,max,20,0.019438159879336357,0.006739745111124891,0.03213657464754782,15,1,4,0.0029929173381608707
+Satellite QKD power x0.5|nominal,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.02446834402645809,-0.0577662702556877,0.008829582202771524,14,0,6,0.16495704650878906
+Satellite QKD power x0.5|nominal,proposed,qkd_priority,weighted_secure_ratio,max,20,0.008573717948717956,-0.00979717566995442,0.026944611567390333,12,2,6,0.2871272506036675
+Satellite QKD power x2|compound_stress,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.5093501353291948,-0.6296621820312851,-0.38903808862710454,20,0,0,1.9073486328125e-06
+Satellite QKD power x2|compound_stress,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.07556089743589742,0.05711668433128339,0.09400511054051144,19,1,0,9.569173157059432e-05
+Satellite QKD power x2|compound_stress,proposed,max_security,energy_per_secure_unit,min,20,-0.6992732536360127,-0.8424159519285263,-0.5561305553434991,20,0,0,1.9073486328125e-06
+Satellite QKD power x2|compound_stress,proposed,max_security,weighted_secure_ratio,max,20,0.10997360482654599,0.0872850393097942,0.13266217034329778,19,1,0,9.555744839077428e-05
+Satellite QKD power x2|compound_stress,proposed,latency_first,energy_per_secure_unit,min,20,-0.5498538318107491,-0.6730545620204176,-0.42665310160108066,20,0,0,1.9073486328125e-06
+Satellite QKD power x2|compound_stress,proposed,latency_first,weighted_secure_ratio,max,20,0.10047605580693812,0.080256088669139,0.12069602294473725,20,0,0,1.9073486328125e-06
+Satellite QKD power x2|compound_stress,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.5180673449546306,-0.6137632018934147,-0.42237148801584645,20,0,0,1.9073486328125e-06
+Satellite QKD power x2|compound_stress,proposed,pqc_trust,weighted_secure_ratio,max,20,0.10175339366515834,0.08407277156470189,0.1194340157656148,20,0,0,1.9073486328125e-06
+Satellite QKD power x2|compound_stress,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.6634133960619332,-0.8109474593482435,-0.5158793327756228,20,0,0,1.9073486328125e-06
+Satellite QKD power x2|compound_stress,proposed,qkd_priority,weighted_secure_ratio,max,20,0.11148661387631978,0.08852662065087988,0.13444660710175968,19,1,0,9.569173157059432e-05
+Satellite QKD power x2|nominal,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.24690420786477763,-0.30991532765014496,-0.1838930880794103,19,0,1,3.814697265625e-06
+Satellite QKD power x2|nominal,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.026791101055806933,0.006290844580015036,0.04729135753159883,11,4,5,0.05652596116243788
+Satellite QKD power x2|nominal,proposed,max_security,energy_per_secure_unit,min,20,-0.25626871506175364,-0.3227627944906897,-0.1897746356328176,19,0,1,3.814697265625e-06
+Satellite QKD power x2|nominal,proposed,max_security,weighted_secure_ratio,max,20,0.029364630467571606,0.00863052366562089,0.050098737269522325,15,1,4,0.005687596426614427
+Satellite QKD power x2|nominal,proposed,latency_first,energy_per_secure_unit,min,20,-0.050435454390321446,-0.08649248553649797,-0.014378423244144935,13,0,7,0.01923370361328125
+Satellite QKD power x2|nominal,proposed,latency_first,weighted_secure_ratio,max,20,0.016068061840120662,0.00022278184990966177,0.03191334183033166,12,4,4,0.030206455833342093
+Satellite QKD power x2|nominal,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.1524488671863088,-0.2020394127526534,-0.10285832161996417,19,0,1,3.814697265625e-06
+Satellite QKD power x2|nominal,proposed,pqc_trust,weighted_secure_ratio,max,20,0.02340214932126696,0.00831298872779098,0.03849130991474294,16,1,3,0.0022019744329783045
+Satellite QKD power x2|nominal,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.07763564447008718,-0.13213160635771254,-0.02313968258246181,16,0,4,0.0031528472900390625
+Satellite QKD power x2|nominal,proposed,qkd_priority,weighted_secure_ratio,max,20,0.01253770739064856,-0.007107375612790498,0.03218279039408762,12,2,6,0.1848770053046347
+Satellite QKD power x4|compound_stress,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.7650929539681082,-0.9504828560474052,-0.5797030518888111,20,0,0,1.9073486328125e-06
+Satellite QKD power x4|compound_stress,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.07556089743589742,0.05711668433128339,0.09400511054051144,19,1,0,9.569173157059432e-05
+Satellite QKD power x4|compound_stress,proposed,max_security,energy_per_secure_unit,min,20,-1.0225467662022292,-1.241905936588119,-0.8031875958163393,20,0,0,1.9073486328125e-06
+Satellite QKD power x4|compound_stress,proposed,max_security,weighted_secure_ratio,max,20,0.10997360482654599,0.0872850393097942,0.13266217034329778,19,1,0,9.555744839077428e-05
+Satellite QKD power x4|compound_stress,proposed,latency_first,energy_per_secure_unit,min,20,-0.7974603322122659,-0.9842101611930745,-0.6107105032314573,20,0,0,1.9073486328125e-06
+Satellite QKD power x4|compound_stress,proposed,latency_first,weighted_secure_ratio,max,20,0.10047605580693812,0.080256088669139,0.12069602294473725,20,0,0,1.9073486328125e-06
+Satellite QKD power x4|compound_stress,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.7374562986015458,-0.8869918934934984,-0.5879207037095933,20,0,0,1.9073486328125e-06
+Satellite QKD power x4|compound_stress,proposed,pqc_trust,weighted_secure_ratio,max,20,0.10175339366515834,0.08407277156470189,0.1194340157656148,20,0,0,1.9073486328125e-06
+Satellite QKD power x4|compound_stress,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.9820362276211678,-1.209559039242602,-0.7545134159997336,20,0,0,1.9073486328125e-06
+Satellite QKD power x4|compound_stress,proposed,qkd_priority,weighted_secure_ratio,max,20,0.11148661387631978,0.08852662065087988,0.13444660710175968,19,1,0,9.569173157059432e-05
+Satellite QKD power x4|nominal,proposed,milp_max_secure,energy_per_secure_unit,min,20,-0.3908217568934368,-0.49247139808041485,-0.28917211570645873,19,0,1,3.814697265625e-06
+Satellite QKD power x4|nominal,proposed,milp_max_secure,weighted_secure_ratio,max,20,0.02609822775263952,0.0057485761113028055,0.04644787939397623,10,4,6,0.0854321165199584
+Satellite QKD power x4|nominal,proposed,max_security,energy_per_secure_unit,min,20,-0.40657530236454187,-0.5141704925539733,-0.29898011217511045,19,0,1,3.814697265625e-06
+Satellite QKD power x4|nominal,proposed,max_security,weighted_secure_ratio,max,20,0.028671757164404194,0.008197895242455334,0.04914561908635305,15,1,4,0.006369293884772355
+Satellite QKD power x4|nominal,proposed,latency_first,energy_per_secure_unit,min,20,-0.09716800073128304,-0.15974890742832837,-0.03458709403423771,15,0,5,0.005580902099609375
+Satellite QKD power x4|nominal,proposed,latency_first,weighted_secure_ratio,max,20,0.015375188536953249,-0.0003791229890845998,0.031129500062991096,12,3,5,0.04776043385592981
+Satellite QKD power x4|nominal,proposed,pqc_trust,energy_per_secure_unit,min,20,-0.2469085416326246,-0.32355857648041664,-0.17025850678483256,20,0,0,1.9073486328125e-06
+Satellite QKD power x4|nominal,proposed,pqc_trust,weighted_secure_ratio,max,20,0.02270927601809955,0.008446560930202527,0.036971991105996575,16,1,3,0.00171142256919972
+Satellite QKD power x4|nominal,proposed,qkd_priority,energy_per_secure_unit,min,20,-0.14568255872485986,-0.239087617184744,-0.05227750026497571,16,0,4,0.0023250579833984375
+Satellite QKD power x4|nominal,proposed,qkd_priority,weighted_secure_ratio,max,20,0.01184483408748115,-0.007668518985174681,0.03135818716013698,12,2,6,0.22476819421804617
